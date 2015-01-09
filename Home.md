@@ -1,6 +1,7 @@
 # Soundpinner: App for mapping audio.
 
-![Soundpinner, efficient mapping of audio](https://raw.githubusercontent.com/yasminakada/soundpinner/master/sounpinner-logo-example.jpg) 
+![Soundpinner, efficient mapping of audio](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/sounpinner-logo-example.jpg) 
+
 
 ### IDEA
 A smart-device can be used to record audio. In case of an interview or a lecture audio recordings can be very long.  Listening back to the audio and finding a specific part can be a hassle.  Pinning the audio while recording can make this easier. 
@@ -34,8 +35,12 @@ APIs that will be used:
 * AudioTrack
 * AudioManager
 
-### INTERFACE SKETCHES
-![Interface sketches](https://raw.githubusercontent.com/yasminakada/soundpinner/master/sketches.jpg)
+### USER INTERFACE DESIGN
+![Interface sketches](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/sketches.jpg)
+
+![First mock-ups  for the recording feature.](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/recording-audio-mockups.jpg)
+
+![First mock-ups for the browsing feature.](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/browsing-audio-mockups.jpg)
 
 ### POTENTIAL PROBLEMS
 Visualization of the audio together with the pins and notes could be a very difficult task. Also, the app should allow quick pinning, which means that the device should not lock the screen while recording. This will delay the the user because the user might need to unlock the screen before he can access the app. Audio recovery might also be needed when the app closes unexpectedly so no recordings are lost. 
