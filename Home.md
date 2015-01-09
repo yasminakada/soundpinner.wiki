@@ -39,8 +39,12 @@ APIs that will be used:
 ![Interface sketches](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/sketches.jpg)
 
 ![First mock-ups  for the recording feature.](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/recording-audio-mockups.jpg)
+For larger image: [RECORDING INTERFACE](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/recording-audio-mockups.jpg)
 
 ![First mock-ups for the browsing feature.](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/browsing-audio-mockups.jpg)
+For larger image: [BROWSING INTERFACE](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/browsing-audio-mockups.jpg)
+
+The final interface will most likely differ from the images shown above. The sketches and designs will be used as a guideline.
 
 ### POTENTIAL PROBLEMS
 Visualization of the audio together with the pins and notes could be a very difficult task. Also, the app should allow quick pinning, which means that the device should not lock the screen while recording. This will delay the the user because the user might need to unlock the screen before he can access the app. Audio recovery might also be needed when the app closes unexpectedly so no recordings are lost. 
