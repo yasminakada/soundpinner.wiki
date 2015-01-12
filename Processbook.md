@@ -1,0 +1,1 @@
+* 12/01/2015  Working on activity flow of the app. Fragments and buttons and inter-communication between fragments.
