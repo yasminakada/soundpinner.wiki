@@ -5,4 +5,6 @@
     - Basic recording is now available. Still needs to store each file separately, and better UI.
 * 14/01/2015
     - Recording and playing last file is functioning better. The code still needs to be cleaned up.
-    - Storing files in a main folder is working as of now. Every recording is recorded in separate file, with a predefined name. User should be able to rename files still (not the case at the moment). 
+    - Storing files in a main folder is working as of now. Every recording is recorded in separate file, with a predefined name. User should be able to rename files still (not the case at the moment).
+* 15/01/2015
+    - BrowseFragment works now as a ListView. For now clickin an item will lead you to an empty activity. This will be changed of course. 
