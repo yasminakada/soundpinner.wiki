@@ -8,3 +8,9 @@
     - Storing files in a main folder is working as of now. Every recording is recorded in separate file, with a predefined name. User should be able to rename files still (not the case at the moment).
 * 15/01/2015
     - BrowseFragment works now as a ListView. For now clickin an item will lead you to an empty activity. This will be changed of course. 
+* 16/01/2015
+    - Listening to a file chosen from the list is now possible.
+    - I am getting frustrated over the look of the app, it is too ugly. Trying the look of TabHost layout, still not pleased.
+    - TODO: Code is getting messy , needs cleaning up.
+    - TODO: Some kind of visualizer and forwarding the audio to a position (like 00:43).
+    - TODO: Show position while playing (time)
