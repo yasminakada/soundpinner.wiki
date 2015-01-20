@@ -14,3 +14,9 @@
     - TODO: Code is getting messy , needs cleaning up.
     - TODO: Some kind of visualizer and forwarding the audio to a position (like 00:43).
     - TODO: Show position while playing (time)
+* 19/01/2015
+    - Didn't get far wil the renaming. Still some little bugs perhaps
+* 20/01/2015
+    - Finally renaming works
+    - Also some changes to the look of the app. Still needs lots of work.
+    
