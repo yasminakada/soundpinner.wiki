@@ -21,4 +21,7 @@
     - Also some changes to the look of the app. Still needs lots of work.
 * 21/01/2015
     - Seekbar doesn't work yet, but at least now it is known that there is a seekbar functionality available within android. Still need to figure out the specifics a little more, since it doesn't work yet.
-    
+* 22/01/2015
+   - Seekbar works. Forgot to call method, which was the biggest reason it didn't work.
+   - Added "delete file" option in ListenActivity.
+
