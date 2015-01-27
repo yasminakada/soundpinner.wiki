@@ -24,4 +24,5 @@
 * 22/01/2015
    - Seekbar works. Forgot to call method, which was the biggest reason it didn't work.
    - Added "delete file" option in ListenActivity.
-
+* 26/01/2015
+   - Dialog for renaming when recording is now available. But has a bug. Need to straighten this out.
