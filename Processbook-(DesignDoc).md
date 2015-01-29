@@ -31,9 +31,9 @@ APIs that will be used:
 * MediaPlayer
 
 ### USER INTERFACE DESIGN
-![Interface sketches](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/sketches.jpg)
+![Interface sketches](https://raw.githubusercontent.com/yasminakada/soundpinner/master/doc/sketches.jpg)
 
-![First mock-ups  for the recording feature.](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/recording-audio-mockups.jpg)
+![First mock-ups  for the recording feature.](https://raw.githubusercontent.com/yasminakada/soundpinner/master/doc/recording-audio-mockups.jpg)
 For larger image: [RECORDING INTERFACE](https://raw.githubusercontent.com/yasminakada/soundpinner/master/doc/recording-audio-mockups.jpg)
 
 ![First mock-ups for the browsing feature.](https://raw.githubusercontent.com/yasminakada/soundpinner/master/doc/browsing-audio-mockups.jpg)
