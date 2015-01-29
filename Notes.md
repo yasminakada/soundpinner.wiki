@@ -36,4 +36,4 @@
    - Minor interface design changes.
 * 29/01/2015
    - Edit of processbook (design doc) 
-   - Making new designs, closer to original
+   - Making new design mockups, closer to final product
