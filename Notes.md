@@ -34,3 +34,6 @@
    - removed unused classes and files
    - Cleanup of the code, still needs more cleanup
    - Minor interface design changes.
+* 29/01/2015
+   - Edit of processbook (design doc) 
+   - Making new designs, closer to original
