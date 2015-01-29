@@ -39,7 +39,11 @@ For larger image: [RECORDING INTERFACE](https://raw.githubusercontent.com/yasmin
 ![First mock-ups for the browsing feature.](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/browsing-audio-mockups.jpg)
 For larger image: [BROWSING INTERFACE](https://raw.githubusercontent.com/yasminakada/soundpinner/master/images/browsing-audio-mockups.jpg)
 
-The final interface will most likely differ from the images shown above. The sketches and designs will be used as a guideline.
+The final interface differed from the images shown above:
+
+![Final Interface Design](https://raw.githubusercontent.com/yasminakada/soundpinner/master/doc/mockup-final-mvp-2.png)
+The final appdesign was made with keeping in mind the transition from "SoundRec", a simple audio recording application, to "SoundPinner", an audio recording organizer. Each screen should be as minimalistic as possible and leave room for the extra functionality which might be implemented. Unfortunately there was no time for the implementation of adding pins and notes to audio.
+
 
 ### ORIGINAL CONCEPT
 A smart-device can be used to record audio. In case of an interview or a lecture audio recordings can be very long.  Listening back to the audio and finding a specific part can be a hassle.  Pinning (adding annotations) the audio while recording can make this easier. 
