@@ -12,7 +12,8 @@ The minimal viable product will have the following features:
 * Recording audio
 * Storing audio files on the device
 * Browsing through audio files
-* Renaming audio files
+* Renaming files
+* Deleting files
 * Playback of an audio file of choice
 * Control of the playback, such as pause, play, fast forward and fast backward
 
